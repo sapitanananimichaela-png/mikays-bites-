@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikay's Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<section id="authPage" class="auth-page">
+
+    <div class="auth-card">
+
+        <h1>🍽️ Mikay's Bites</h1>
+        <p class="subtitle">Welcome to our Restaurant!</p>
+
+        <!-- LOGIN FORM -->
+        <div id="loginForm">
+
+            <h2>Login Account</h2>
+
+            <label>Username</label>
+            <input
+                id="loginUsername"
+                type="text"
+                placeholder="Enter username"
+            >
+
+            <label>Password</label>
+
+            <div class="password-box">
+                <input
+                    id="loginPassword"
+                    type="password"
+                    placeholder="Enter password"
+                >
+
+                <button
+                    type="button"
+                    class="toggle-password"
+                    onclick="togglePassword('loginPassword', this)"
+                >👁️</button>
+            </div>
+
+            <button class="main-btn" id="loginBtn">
+                Login
+            </button>
+
+            <p class="switch-text">
+                Don't have an account?
+                <a href="#" id="showRegister">Register here</a>
+            </p>
+
+            <p class="demo-info">
+                
+            </p>
+
+        </div>
+
+
+        <!-- REGISTER FORM -->
+        <div id="registerForm" class="hidden">
+
+            <h2>Create Customer Account</h2>
+
+            <label>Full Name</label>
+            <input
+                id="regName"
+                type="text"
+                placeholder="Enter full name"
+            >
+
+            <label>Username</label>
+            <input
+                id="regUsername"
+                type="text"
+                placeholder="Create username"
+            >
+
+            <label>Email</label>
+            <input
+                id="regEmail"
+                type="email"
+                placeholder="Enter email"
+            >
+
+            <label>Password</label>
+
+            <div class="password-box">
+                <input
+                    id="regPassword"
+                    type="password"
+                    placeholder="Create password"
+                >
+
+                <button
+                    type="button"
+                    class="toggle-password"
+                    onclick="togglePassword('regPassword', this)"
+                >👁️</button>
+            </div>
+
+            <label>Confirm Password</label>
+
+            <div class="password-box">
+                <input
+                    id="regConfirm"
+                    type="password"
+                    placeholder="Confirm password"
+                >
+
+                <button
+                    type="button"
+                    class="toggle-password"
+                    onclick="togglePassword('regConfirm', this)"
+                >👁️</button>
+            </div>
+
+            <button class="main-btn" id="registerBtn">
+                Create Account
+            </button>
+
+            <p class="switch-text">
+                Already have an account?
+                <a href="#" id="showLogin">Login here</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAIN WEBSITE -->
+<div id="appPage" class="hidden">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <h2>🍽️ Mikay's Bites</h2>
+
+        <div class="user-area">
+
+            <span id="welcomeUser"></span>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a href="#" id="navHome">Home</a>
+        <a href="#" id="navMenu">Menu</a>
+        <a href="#" id="navOrders">Orders</a>
+        <a href="#" id="navAbout">About</a>
+
+    </nav>
+
+
+    <!-- CUSTOMER PAGE -->
+    <main id="customerPage" class="hidden">
+
+        <section class="hero">
+
+            <p>WELCOME TO MIKAY'S BITES</p>
+
+            <h1>Good Food, Happy Mood!</h1>
+
+            <p>Fresh, delicious and affordable meals.</p>
+
+        </section>
+
+
+        <!-- FOOD MENU -->
+        <section class="section">
+
+            <h2>Our Food Menu</h2>
+
+            <div id="customerMenu" class="menu-grid"></div>
+
+        </section>
+
+
+        <!-- SHOPPING CART -->
+        <section class="order-section">
+
+            <h2>Your Order</h2>
+
+            <div id="cartItems">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="total-row">
+
+                <strong>Total:</strong>
+
+                <strong id="cartTotal">₱0.00</strong>
+
+            </div>
+
+            <button id="placeOrderBtn" class="main-btn">
+                Place Order
+            </button>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section">
+
+            <h2>About Mikay's Bites</h2>
+
+            <p>
+                Mikay's Bites serves delicious and affordable
+                meals for everyone. We believe that good food
+                brings happiness.
+            </p>
+
+        </section>
+
+    </main>
+
+<!-- ABOUT AND CONTACT SECTION -->
+<section class="about-section" id="about">
+
+    <div class="about-heading">
+        <p>GET TO KNOW US</p>
+        <h2>About Mikay's Bites</h2>
+        <span>Good Food, Happy Mood!</span>
+    </div>
+
+    <
+
+        <div class="about-card">
+            <div class="about-icon">❤️</div>
+            <h3>Our Mission</h3>
+            <p>
+                Our mission is to provide quality food,
+                friendly service, and affordable meals
+                for everyone. We believe that good food
+                brings people together.
+            </p>
+        </div>
+
+    </>
+
+    <!-- CONTACT INFORMATION -->
+    <div class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+        <p class="contact-subtitle">
+            We'd love to hear from you!
+        </p>
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+                <span>📞</span>
+                <h3>Phone Number</h3>
+                <p>09630778109</p>
+            </div>
+
+            <div class="contact-card">
+                <span>📧</span>
+                <h3>Email Address</h3>
+                <p>sapitanananimichaela@gmail.com</p>
+            </div>
+
+            <div class="contact-card">
+                <span>📘</span>
+                <h3>Facebook</h3>
+                <p>Mikay's Bites</p>
+                <a href="https://facebook.com/" target="_blank">
+                    Visit Facebook
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <span>📍</span>
+                <h3>Location</h3>
+                <p>brgy.Guintas Hamtic Antique</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ADMIN PAGE -->
+    <main id="adminPage" class="hidden">
+
+        <section class="hero admin-hero">
+
+            <p>ADMIN DASHBOARD</p>
+
+            <h1>Welcome, Admin!</h1>
+
+            <p>Manage your restaurant menu and orders.</p>
+
+        </section>
+
+
+        <!-- ADD NEW FOOD -->
+        <section class="section">
+
+            <h2>Add New Food</h2>
+
+            <div class="admin-form">
+
+                <input
+                    id="foodName"
+                    type="text"
+                    placeholder="Food name"
+                >
+
+                <input
+                    id="foodDescription"
+                    type="text"
+                    placeholder="Food description"
+                >
+
+                <input
+                    id="foodPrice"
+                    type="number"
+                    placeholder="Price"
+                >
+
+                <input
+                    id="foodEmoji"
+                    type="text"
+                    placeholder="Food emoji (e.g. 🍔)"
+                >
+
+                <button id="addFoodBtn" class="main-btn">
+                    Add Food
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- MANAGE MENU -->
+        <section class="section">
+
+            <h2>Manage Food Menu</h2>
+
+            <div id="adminMenu" class="menu-grid"></div>
+
+        </section>
+
+
+        <!-- CUSTOMER ORDERS -->
+        <section class="section">
+
+            <h2>Customer Orders</h2>
+
+            <div id="adminOrders"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ORDER SUCCESS MODAL -->
+    <div id="successModal" class="modal">
+
+        <div class="modal-card">
+
+            <div class="success-icon">✓</div>
+
+            <h2>Order Successfully!</h2>
+
+            <p>Thank you for ordering at Mikay's Bites!</p>
+
+            <div class="order-details">
+
+                <p id="successDetails"></p>
+
+                <h3 id="successTotal"></h3>
+
+            </div>
+
+            <button id="closeSuccess" class="main-btn">
+                Continue Shopping
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- LOGOUT CONFIRMATION -->
+    <div id="logoutModal" class="modal">
+
+        <div class="modal-card">
+
+            <h2>Logout Account?</h2>
+
+            <p>Are you sure you want to logout?</p>
+
+            <button id="confirmLogout" class="main-btn">
+                Yes, Logout
+            </button>
+
+            <button id="cancelLogout" class="secondary-btn">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Mikay's Bites. All Rights Reserved.</p>
+
+    </footer>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
